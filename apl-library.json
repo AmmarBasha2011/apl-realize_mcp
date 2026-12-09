@@ -1,20 +1,20 @@
 {
-  "name": "realize_mcp",
-  "package": "realize-mcp",
-  "version": "1.0.0",
-  "title": "مكتبة realize_mcp — مكتبة realize للغة APL للغة APL",
-  "description": "مكتبة realize للغة APL. كلمات عربية للغة APL تلف حزمة realize.",
-  "entry": "realize_mcp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "realize-mcp"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "realize_mcp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-realize_mcp"
+ "name": "realize_mcp",
+ "package": "realize-mcp",
+ "version": "1.0.0",
+ "title": "مكتبة realize_mcp للغة APL",
+ "description": "مكتبة realize للغة APL. كلمات عربية للغة APL تلف حزمة realize.",
+ "entry": "realize_mcp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "realize-mcp"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "realize_mcp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-realize_mcp"
 }
